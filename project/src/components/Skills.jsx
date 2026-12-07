@@ -14,6 +14,23 @@ const skills = [
   { name: 'CSS', logo: '/logos/css.png' },
   { name: 'JavaScript', logo: '/logos/js.png' },
   { name: 'React', logo: '/logos/react.png' },
+  { name: 'Node.js', logo: '/logos/nodejs.svg' },
+  { name: 'SQL', logo: '/logos/mysql.png' },
+  { name: 'Pandas', logo: '/logos/pandas.svg' },
+  { name: 'NumPy', logo: '/logos/numpy.svg' },
+  { name: 'Scikit-learn', logo: '/logos/scikitlearn.svg' },
+  { name: 'Matplotlib', logo: '/logos/matplotlib.svg' },
+  { name: 'Deep Learning', logo: '/logos/ml.png' },
+  { name: 'Natural Language Processing (NLP)', logo: '/logos/huggingface.svg' },
+  { name: 'Large Language Models (LLMs)', logo: '/logos/huggingface.svg' },
+  { name: 'Computer Vision', logo: '/logos/opencv.svg' },
+  { name: 'Generative AI', logo: '/logos/huggingface.svg' },
+  { name: 'Model Fine-Tuning', logo: '/logos/pytorch.svg' },
+  { name: 'PyTorch', logo: '/logos/pytorch.svg' },
+  { name: 'Hugging Face Transformers', logo: '/logos/huggingface.svg' },
+  { name: 'Flask', logo: '/logos/flask.svg' },
+  { name: 'Git & GitHub', logo: '/logos/github.svg' },
+  { name: 'Docker', logo: '/logos/docker.svg' },
 ];
 
 const Skills = () => {
