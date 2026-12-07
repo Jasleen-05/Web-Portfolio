@@ -98,31 +98,31 @@ const projects = [
     title: 'Zero-Latency Voice RAG for Technical Manuals',
     description:
       'Real-time voice retrieval system for technical manuals with speech recognition, hybrid search, and streaming speech output.',
-    tech: ['Python', 'Whisper', 'Sentence Transformers', 'BM25', 'Qdrant', 'Piper'],
+    tech: ['Python', 'Whisper', 'Qdrant'],
     link: 'https://github.com/Jasleen-05/Zero-Latency-Voice-RAG-for-Technical-Manuals',
   },
   {
     title: 'Adobe Hackathon Round 1A',
     description: 'Python repository for Adobe Hackathon Round 1A.',
-    tech: ['Python', 'PyMuPDF', 'langid', 'Docker'],
+    tech: ['Python', 'PyMuPDF', 'Docker'],
     link: 'https://github.com/Jasleen-05/Adobe-Hackathon-Round-1A',
   },
   {
     title: 'Adobe Hackathon Round 1B',
     description: 'Python repository for Adobe Hackathon Round 1B.',
-    tech: ['Python', 'PyMuPDF', 'scikit-learn', 'Docker'],
+    tech: ['Python', 'scikit-learn', 'PyMuPDF'],
     link: 'https://github.com/Jasleen-05/Adobe-Hackathon-Round-1B',
   },
   {
     title: 'Roxiler Full-Stack',
     description: 'Full-stack JavaScript application.',
-    tech: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Sequelize', 'Tailwind CSS'],
+    tech: ['React', 'Node.js', 'PostgreSQL'],
     link: 'https://github.com/Jasleen-05/roxiler-fullstack',
   },
   {
     title: 'Extrack',
     description: 'Kotlin application repository.',
-    tech: ['Kotlin', 'Android Studio', 'Firebase', 'Cloud Firestore', 'SQLite', 'Gradle'],
+    tech: ['Kotlin', 'Firebase', 'SQLite'],
     link: 'https://github.com/Jasleen-05/Extrack',
   },
 ];
