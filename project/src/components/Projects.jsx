@@ -93,49 +93,37 @@ const projects = [
       "Lightweight AI chatbot using Meta's LLaMA model with Flask & Hugging Face Transformers.",
     tech: ['Python', 'Flask', 'LLaMA', 'Transformers'],
     link: 'https://github.com/Jasleen-05/llama-chatbot',
-  },,
+  },
   {
     title: 'Zero-Latency Voice RAG for Technical Manuals',
     description:
       'Real-time voice retrieval system for technical manuals with speech recognition, hybrid search, and streaming speech output.',
-    tech: ['Python'],
+    tech: ['Python', 'Whisper', 'Sentence Transformers', 'BM25', 'Qdrant', 'Piper'],
     link: 'https://github.com/Jasleen-05/Zero-Latency-Voice-RAG-for-Technical-Manuals',
   },
   {
     title: 'Adobe Hackathon Round 1A',
     description: 'Python repository for Adobe Hackathon Round 1A.',
-    tech: ['Python'],
+    tech: ['Python', 'PyMuPDF', 'langid', 'Docker'],
     link: 'https://github.com/Jasleen-05/Adobe-Hackathon-Round-1A',
   },
   {
     title: 'Adobe Hackathon Round 1B',
     description: 'Python repository for Adobe Hackathon Round 1B.',
-    tech: ['Python'],
+    tech: ['Python', 'PyMuPDF', 'scikit-learn', 'Docker'],
     link: 'https://github.com/Jasleen-05/Adobe-Hackathon-Round-1B',
   },
   {
     title: 'Roxiler Full-Stack',
     description: 'Full-stack JavaScript application.',
-    tech: ['JavaScript'],
+    tech: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Sequelize', 'Tailwind CSS'],
     link: 'https://github.com/Jasleen-05/roxiler-fullstack',
   },
   {
     title: 'Extrack',
     description: 'Kotlin application repository.',
-    tech: ['Kotlin'],
+    tech: ['Kotlin', 'Android Studio', 'Firebase', 'Cloud Firestore', 'SQLite', 'Gradle'],
     link: 'https://github.com/Jasleen-05/Extrack',
-  },
-  {
-    title: 'Birthday Website',
-    description: 'Interactive birthday page with animated decorations, cake-cutting effects, and a letter reveal.',
-    tech: ['CSS', 'Private'],
-    link: 'https://github.com/Jasleen-05/birthday-website',
-  },
-  {
-    title: 'Adobe Hackathon Round 3',
-    description: 'AI document platform with PDF upload, semantic search, and contextual insights.',
-    tech: ['Python', 'Private'],
-    link: 'https://github.com/Jasleen-05/Adobe-Hackathon-Round-3',
   },
 ];
 
