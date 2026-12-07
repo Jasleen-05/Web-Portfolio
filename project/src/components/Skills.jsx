@@ -1,4 +1,5 @@
 import React from 'react';
+import { FaBrain, FaDatabase, FaLanguage, FaMagic, FaRobot, FaSlidersH } from 'react-icons/fa';
 
 const skills = [
   { name: 'Python', logo: '/logos/python.png' },
@@ -15,17 +16,17 @@ const skills = [
   { name: 'JavaScript', logo: '/logos/js.png' },
   { name: 'React', logo: '/logos/react.png' },
   { name: 'Node.js', logo: '/logos/nodejs.svg' },
-  { name: 'SQL', logo: '/logos/mysql.png' },
+  { name: 'SQL', Icon: FaDatabase },
   { name: 'Pandas', logo: '/logos/pandas.svg' },
   { name: 'NumPy', logo: '/logos/numpy.svg' },
   { name: 'Scikit-learn', logo: '/logos/scikitlearn.svg' },
   { name: 'Matplotlib', logo: '/logos/matplotlib.svg' },
-  { name: 'Deep Learning', logo: '/logos/ml.png' },
-  { name: 'Natural Language Processing (NLP)', logo: '/logos/huggingface.svg' },
-  { name: 'Large Language Models (LLMs)', logo: '/logos/huggingface.svg' },
+  { name: 'Deep Learning', Icon: FaBrain },
+  { name: 'Natural Language Processing (NLP)', Icon: FaLanguage },
+  { name: 'Large Language Models (LLMs)', Icon: FaRobot },
   { name: 'Computer Vision', logo: '/logos/opencv.svg' },
-  { name: 'Generative AI', logo: '/logos/huggingface.svg' },
-  { name: 'Model Fine-Tuning', logo: '/logos/pytorch.svg' },
+  { name: 'Generative AI', Icon: FaMagic },
+  { name: 'Model Fine-Tuning', Icon: FaSlidersH },
   { name: 'PyTorch', logo: '/logos/pytorch.svg' },
   { name: 'Hugging Face Transformers', logo: '/logos/huggingface.svg' },
   { name: 'Flask', logo: '/logos/flask.svg' },
@@ -43,12 +44,19 @@ const Skills = () => {
           <div className="flex flex-col md:flex-row items-center justify-between gap-10">
             {/* Skills List */}
             <div className="flex flex-wrap justify-center gap-4 text-lg md:w-2/3">
-              {skills.map((skill, index) => (
+              {skills.map((skill, index) => {
+                const SkillIcon = skill.Icon;
+                return (
                   <span key={index} className="skill-tag flex items-center gap-2">
-                <img src={skill.logo} alt={skill.name} className="skill-icon-glow"/>
-                {skill.name}
-              </span>
-              ))}
+                    {skill.logo ? (
+                      <img src={skill.logo} alt="" className="skill-icon-glow" />
+                    ) : (
+                      <SkillIcon aria-hidden="true" focusable="false" className="skill-icon-glow" />
+                    )}
+                    {skill.name}
+                  </span>
+                );
+              })}
             </div>
 
            {/* 3D Image */}
