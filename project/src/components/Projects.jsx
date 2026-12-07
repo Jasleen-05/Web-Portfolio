@@ -98,89 +98,108 @@ const projects = [
 
 const repositories = [
   {
-    "name": "E-Bidding",
-    "language": "HTML",
-    "url": "https://github.com/Jasleen-05/E-bidding"
+    title: "E-Bidding",
+    description: "Online bidding site with account registration, login, and bidding history.",
+    tech: ["HTML"],
+    link: "https://github.com/Jasleen-05/E-bidding"
   },
   {
-    "name": "Web Portfolio",
-    "language": "JavaScript",
-    "url": "https://github.com/Jasleen-05/Web-Portfolio"
+    title: "Web Portfolio",
+    description: "Personal portfolio built with React, Tailwind CSS, JavaScript, and a 3D Spline background.",
+    tech: ["JavaScript"],
+    link: "https://github.com/Jasleen-05/Web-Portfolio"
   },
   {
-    "name": "Zero-Latency Voice RAG for Technical Manuals",
-    "language": "Python",
-    "url": "https://github.com/Jasleen-05/Zero-Latency-Voice-RAG-for-Technical-Manuals"
+    title: "Zero-Latency Voice RAG for Technical Manuals",
+    description: "Real-time voice retrieval system for technical manuals with speech recognition, hybrid search, and streaming speech output.",
+    tech: ["Python"],
+    link: "https://github.com/Jasleen-05/Zero-Latency-Voice-RAG-for-Technical-Manuals"
   },
   {
-    "name": "Mistral Chatbot",
-    "language": "CSS",
-    "url": "https://github.com/Jasleen-05/Mistral-Chatbot"
+    title: "Mistral Chatbot",
+    description: "Offline, locally hosted Mistral-7B chatbot with a Flask web interface.",
+    tech: ["CSS"],
+    link: "https://github.com/Jasleen-05/Mistral-Chatbot"
   },
   {
-    "name": "AURA",
-    "language": "Kotlin",
-    "url": "https://github.com/Jasleen-05/Aura"
+    title: "AURA",
+    description: "AI-powered women’s safety ecosystem for threat detection and proactive safety support.",
+    tech: ["Kotlin"],
+    link: "https://github.com/Jasleen-05/Aura"
   },
   {
-    "name": "Early Disease Detection",
-    "language": "Jupyter Notebook",
-    "url": "https://github.com/Jasleen-05/Early-Disease-Detection"
+    title: "Early Disease Detection",
+    description: "Machine-learning model that predicts heart disease from patient health indicators.",
+    tech: ["Jupyter Notebook"],
+    link: "https://github.com/Jasleen-05/Early-Disease-Detection"
   },
   {
-    "name": "Crypto Website",
-    "language": "TypeScript",
-    "url": "https://github.com/Jasleen-05/crypto-website-jasleen"
+    title: "Crypto Website",
+    description: "React and TypeScript crypto web app built with Tailwind CSS and shadcn/ui.",
+    tech: ["TypeScript"],
+    link: "https://github.com/Jasleen-05/crypto-website-jasleen"
   },
   {
-    "name": "Property Price Prediction",
-    "language": "Jupyter Notebook",
-    "url": "https://github.com/Jasleen-05/Property-Price-Prediction"
+    title: "Property Price Prediction",
+    description: "California property price prediction using linear regression and model evaluation.",
+    tech: ["Jupyter Notebook"],
+    link: "https://github.com/Jasleen-05/Property-Price-Prediction"
   },
   {
-    "name": "Stable Diffusion Chatbot",
-    "language": "CSS",
-    "url": "https://github.com/Jasleen-05/Stable-diffusion-chatbot"
+    title: "Stable Diffusion Chatbot",
+    description: "Flask chatbot that generates images from text prompts with Stable Diffusion.",
+    tech: ["CSS"],
+    link: "https://github.com/Jasleen-05/Stable-diffusion-chatbot"
   },
   {
-    "name": "LLaMA Chatbot",
-    "language": "CSS",
-    "url": "https://github.com/Jasleen-05/llama-chatbot"
+    title: "LLaMA Chatbot",
+    description: "Local AI chatbot built with Meta’s LLaMA, Flask, and Hugging Face Transformers.",
+    tech: ["CSS"],
+    link: "https://github.com/Jasleen-05/llama-chatbot"
   },
   {
-    "name": "Customer Churn Prediction",
-    "language": "Jupyter Notebook",
-    "url": "https://github.com/Jasleen-05/Customer-Churn-Prediction"
+    title: "Customer Churn Prediction",
+    description: "Machine-learning model that predicts customer churn from account and service data.",
+    tech: ["Jupyter Notebook"],
+    link: "https://github.com/Jasleen-05/Customer-Churn-Prediction"
   },
   {
-    "name": "Adobe Hackathon Round 1A",
-    "language": "Python",
-    "url": "https://github.com/Jasleen-05/Adobe-Hackathon-Round-1A"
+    title: "Adobe Hackathon Round 1A",
+    description: "Python repository for Adobe Hackathon Round 1A.",
+    tech: ["Python"],
+    link: "https://github.com/Jasleen-05/Adobe-Hackathon-Round-1A"
   },
   {
-    "name": "Adobe Hackathon Round 1B",
-    "language": "Python",
-    "url": "https://github.com/Jasleen-05/Adobe-Hackathon-Round-1B"
+    title: "Adobe Hackathon Round 1B",
+    description: "Python repository for Adobe Hackathon Round 1B.",
+    tech: ["Python"],
+    link: "https://github.com/Jasleen-05/Adobe-Hackathon-Round-1B"
   },
   {
-    "name": "Roxiler Full-Stack",
-    "language": "JavaScript",
-    "url": "https://github.com/Jasleen-05/roxiler-fullstack"
+    title: "Roxiler Full-Stack",
+    description: "Full-stack JavaScript application.",
+    tech: ["JavaScript"],
+    link: "https://github.com/Jasleen-05/roxiler-fullstack"
   },
   {
-    "name": "Extrack",
-    "language": "Kotlin",
-    "url": "https://github.com/Jasleen-05/Extrack"
+    title: "Extrack",
+    description: "Kotlin application repository.",
+    tech: ["Kotlin"],
+    link: "https://github.com/Jasleen-05/Extrack"
   },
   {
-    "name": "Birthday Website",
-    "language": "CSS",
-    "url": "https://github.com/Jasleen-05/birthday-website"
+    title: "Birthday Website",
+    description: "Interactive birthday page with animated decorations, cake-cutting effects, and a letter reveal.",
+    tech: ["CSS"],
+    link: "https://github.com/Jasleen-05/birthday-website",
+    private: true
   },
   {
-    "name": "Adobe Hackathon Round 3",
-    "language": "Python",
-    "url": "https://github.com/Jasleen-05/Adobe-Hackathon-Round-3"
+    title: "Adobe Hackathon Round 3",
+    description: "AI document platform with PDF upload, semantic search, and contextual insights.",
+    tech: ["Python"],
+    link: "https://github.com/Jasleen-05/Adobe-Hackathon-Round-3",
+    private: true
   }
 ];
 
@@ -242,40 +261,51 @@ const Projects = () => {
           ))}
         </div>
 
-        <div className="repository-collection" aria-labelledby="repository-heading">
-          <div className="repository-heading">
-            <h4 id="repository-heading" className="repository-title">
-              All repositories
-            </h4>
-            <a
-              href="https://github.com/Jasleen-05?tab=repositories"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="repository-profile-link"
-            >
-              View GitHub profile
-            </a>
-          </div>
+        <div className="mt-16" aria-labelledby="repositories-heading">
+          <h3 id="repositories-heading" className="text-3xl font-bold text-purple-600 mb-10 text-center">
+            Repositories
+          </h3>
 
-          <ul className="repository-list" aria-label="All GitHub repositories">
+          <div className="flex flex-wrap justify-center gap-8">
             {repositories.map((repository) => (
-              <li key={repository.name}>
-                <a
-                  href={repository.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="repository-link"
-                  aria-label={`Open ${repository.name} on GitHub (opens in a new tab)`}
-                >
-                  <span className="repository-name">{repository.name}</span>
-                  <span className="repository-meta">
-                    <span>{repository.language}</span>
-                    <span className="repository-action">View repository</span>
-                  </span>
-                </a>
-              </li>
+              <div key={repository.title} className="flip-card">
+                <div className="flip-inner">
+                  <div className="flip-front project-bubble">
+                    <h4 className="project-title">{repository.title}</h4>
+                    <p className="project-description mt-2">{repository.description}</p>
+                    <div className="flex flex-wrap gap-2 mt-4">
+                      {repository.tech.map((tech) => (
+                        <span
+                          key={tech}
+                          className="text-sm bg-purple-100 text-purple-700 px-2 py-1 rounded-full"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                      {repository.private && (
+                        <span className="text-sm bg-purple-100 text-purple-700 px-2 py-1 rounded-full">
+                          Private
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="flip-back">
+                    <div className="flex flex-col items-center gap-2">
+                      <a
+                        href={repository.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-button"
+                      >
+                        View Repository
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
             ))}
-          </ul>
+          </div>
         </div>
       </div>
     </section>
