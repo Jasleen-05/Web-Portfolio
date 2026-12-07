@@ -166,6 +166,21 @@ const repositories = [
     "name": "Roxiler Full-Stack",
     "language": "JavaScript",
     "url": "https://github.com/Jasleen-05/roxiler-fullstack"
+  },
+  {
+    "name": "Extrack",
+    "language": "Kotlin",
+    "url": "https://github.com/Jasleen-05/Extrack"
+  },
+  {
+    "name": "Birthday Website",
+    "language": "CSS",
+    "url": "https://github.com/Jasleen-05/birthday-website"
+  },
+  {
+    "name": "Adobe Hackathon Round 3",
+    "language": "Python",
+    "url": "https://github.com/Jasleen-05/Adobe-Hackathon-Round-3"
   }
 ];
 
@@ -230,7 +245,7 @@ const Projects = () => {
         <div className="repository-collection" aria-labelledby="repository-heading">
           <div className="repository-heading">
             <h4 id="repository-heading" className="repository-title">
-              All public repositories
+              All repositories
             </h4>
             <a
               href="https://github.com/Jasleen-05?tab=repositories"
@@ -242,7 +257,7 @@ const Projects = () => {
             </a>
           </div>
 
-          <ul className="repository-list" aria-label="Public GitHub repositories">
+          <ul className="repository-list" aria-label="All GitHub repositories">
             {repositories.map((repository) => (
               <li key={repository.name}>
                 <a
