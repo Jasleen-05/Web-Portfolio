@@ -45,7 +45,7 @@ const projects = [
       'Predicts potential customer loss using behavioral analytics and unsupervised learning.',
     tech: ['Python', 'ML', 'Unsupervised Learning'],
     links: [
-      { label: 'GitHub', url: 'hhttps://github.com/Jasleen-05/Customer-Churn-Prediction' },
+      { label: 'GitHub', url: 'https://github.com/Jasleen-05/Customer-Churn-Prediction' },
       { label: 'Live Demo', url: 'https://customer-churn-prediction-jasleen.streamlit.app/' },
     ],
   },
@@ -94,6 +94,79 @@ const projects = [
     tech: ['Python', 'Flask', 'LLaMA', 'Transformers'],
     link: 'https://github.com/Jasleen-05/llama-chatbot',
   },
+];
+
+const repositories = [
+  {
+    "name": "E-Bidding",
+    "language": "HTML",
+    "url": "https://github.com/Jasleen-05/E-bidding"
+  },
+  {
+    "name": "Web Portfolio",
+    "language": "JavaScript",
+    "url": "https://github.com/Jasleen-05/Web-Portfolio"
+  },
+  {
+    "name": "Zero-Latency Voice RAG for Technical Manuals",
+    "language": "Python",
+    "url": "https://github.com/Jasleen-05/Zero-Latency-Voice-RAG-for-Technical-Manuals"
+  },
+  {
+    "name": "Mistral Chatbot",
+    "language": "CSS",
+    "url": "https://github.com/Jasleen-05/Mistral-Chatbot"
+  },
+  {
+    "name": "AURA",
+    "language": "Kotlin",
+    "url": "https://github.com/Jasleen-05/Aura"
+  },
+  {
+    "name": "Early Disease Detection",
+    "language": "Jupyter Notebook",
+    "url": "https://github.com/Jasleen-05/Early-Disease-Detection"
+  },
+  {
+    "name": "Crypto Website",
+    "language": "TypeScript",
+    "url": "https://github.com/Jasleen-05/crypto-website-jasleen"
+  },
+  {
+    "name": "Property Price Prediction",
+    "language": "Jupyter Notebook",
+    "url": "https://github.com/Jasleen-05/Property-Price-Prediction"
+  },
+  {
+    "name": "Stable Diffusion Chatbot",
+    "language": "CSS",
+    "url": "https://github.com/Jasleen-05/Stable-diffusion-chatbot"
+  },
+  {
+    "name": "LLaMA Chatbot",
+    "language": "CSS",
+    "url": "https://github.com/Jasleen-05/llama-chatbot"
+  },
+  {
+    "name": "Customer Churn Prediction",
+    "language": "Jupyter Notebook",
+    "url": "https://github.com/Jasleen-05/Customer-Churn-Prediction"
+  },
+  {
+    "name": "Adobe Hackathon Round 1A",
+    "language": "Python",
+    "url": "https://github.com/Jasleen-05/Adobe-Hackathon-Round-1A"
+  },
+  {
+    "name": "Adobe Hackathon Round 1B",
+    "language": "Python",
+    "url": "https://github.com/Jasleen-05/Adobe-Hackathon-Round-1B"
+  },
+  {
+    "name": "Roxiler Full-Stack",
+    "language": "JavaScript",
+    "url": "https://github.com/Jasleen-05/roxiler-fullstack"
+  }
 ];
 
 const Projects = () => {
@@ -152,6 +225,42 @@ const Projects = () => {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="repository-collection" aria-labelledby="repository-heading">
+          <div className="repository-heading">
+            <h4 id="repository-heading" className="repository-title">
+              All public repositories
+            </h4>
+            <a
+              href="https://github.com/Jasleen-05?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="repository-profile-link"
+            >
+              View GitHub profile
+            </a>
+          </div>
+
+          <ul className="repository-list" aria-label="Public GitHub repositories">
+            {repositories.map((repository) => (
+              <li key={repository.name}>
+                <a
+                  href={repository.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="repository-link"
+                  aria-label={`Open ${repository.name} on GitHub (opens in a new tab)`}
+                >
+                  <span className="repository-name">{repository.name}</span>
+                  <span className="repository-meta">
+                    <span>{repository.language}</span>
+                    <span className="repository-action">View repository</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

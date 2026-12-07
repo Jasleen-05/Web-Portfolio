@@ -26,7 +26,7 @@ const About = () => {
         <div className="text-center">
           <a
             href="/Jasleen Kaur Matharoo Resume New.pdf"
-            download
+            download="Jasleen Kaur Matharoo Resume.pdf"
             className="inline-block bg-purple-600 text-white px-6 py-2 rounded-full shadow-md hover:bg-purple-700 transition"
           >
             📄 Download Resume

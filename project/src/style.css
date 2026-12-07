@@ -282,3 +282,117 @@ html.dark .nav-link:hover {
   transform: scale(1.1);
   filter: drop-shadow(0 0 18px rgba(255, 255, 255, 1)); /* even more glow on hover */
 }
+
+/* === Public repository list === */
+.repository-collection {
+  margin-top: 4.5rem;
+}
+
+.repository-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.repository-title {
+  margin: 0;
+  color: #8b5cf6;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.repository-profile-link {
+  color: #6b21a8;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+html.dark .repository-profile-link {
+  color: #c4b5fd;
+}
+
+.repository-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2.5rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repository-list li {
+  min-width: 0;
+}
+
+.repository-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem 0.25rem;
+  border-bottom: 1px solid rgba(139, 92, 246, 0.24);
+  color: #1f2937;
+  text-decoration: none;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.repository-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.repository-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.repository-action {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.repository-link:hover,
+.repository-link:focus-visible {
+  padding-left: 0.5rem;
+  color: #6d28d9;
+}
+
+.repository-link:focus-visible {
+  outline: 2px solid #8b5cf6;
+  outline-offset: 3px;
+}
+
+html.dark .repository-link {
+  color: #f9fafb;
+}
+
+html.dark .repository-link:hover,
+html.dark .repository-link:focus-visible {
+  color: #c4b5fd;
+}
+
+html.dark .repository-meta {
+  color: #d1d5db;
+}
+
+@media (max-width: 640px) {
+  .repository-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .repository-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .repository-link {
+    transition: none;
+  }
+}
