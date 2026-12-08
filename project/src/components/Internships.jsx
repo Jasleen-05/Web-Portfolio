@@ -15,7 +15,7 @@ const internships = [
     period: 'Jun 2025 - Aug 2025 | 6 weeks',
     description:
       'Completed six weeks of Basic Telecom training covering Optical Communication Networks, National Internet System, FTTH, Mobile BTS and RFT, MNG PAN, CPAN Networks and EMS, Transmission Systems, and Lease Circuits Line Media.',
-    skills: ['Basic Telecom', 'Optical Communication', 'FTTH', 'BTS and RFT', 'Transmission Systems'],
+    skills: ['Basic Telecom', 'Optical Communication', 'FTTH', 'Transmission Systems'],
   },
 ];
 
