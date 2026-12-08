@@ -98,7 +98,7 @@ const projects = [
     title: 'Zero-Latency Voice RAG for Technical Manuals',
     description:
       'Real-time voice retrieval system for technical manuals with speech recognition, hybrid search, and streaming speech output.',
-    tech: ['Python', 'Whisper', 'Qdrant'],
+    tech: ['Python', 'Whisper', 'RAG'],
     link: 'https://github.com/Jasleen-05/Zero-Latency-Voice-RAG-for-Technical-Manuals',
   },
   {
@@ -122,7 +122,7 @@ const projects = [
   {
     title: 'Extrack',
     description: 'Kotlin application repository.',
-    tech: ['Kotlin', 'Firebase', 'SQLite'],
+    tech: ['Kotlin', 'Firebase', 'Android'],
     link: 'https://github.com/Jasleen-05/Extrack',
   },
 ];
