@@ -50,7 +50,7 @@ I’m a B.Tech CSE student at **Amity University Raipur** (2022–2026), passion
 ## 🧪 Screenshots
 
 ### 🌠 Hero Section (Interactive Spline)
-![Portfolio hero section](screenshots/hero-section.png)
+![Portfolio hero section](screenshots/hero-section-v2.png)
 
 
 ### 💡 Projects Flip Cards
