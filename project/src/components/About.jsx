@@ -7,23 +7,18 @@ const About = () => {
 
       <div className="rounded-2xl bg-white/10 dark:bg-white/10 backdrop-blur-md border border-white/20 shadow-xl transition-all duration-300 hover:scale-[1.02] p-8 max-w-4xl mx-auto text-left">
         <p className="text-lg leading-relaxed text-gray-800 dark:text-white">
-          I’m <span className="font-semibold text-purple-600">Jasleen Kaur Matharoo</span>, a dedicated B.Tech Computer Science student at Amity University Raipur (2022–2026), with a strong foundation in 
-          <span className="font-medium text-purple-500"> Android development, Ethical hacking, ML, Front-End Web Development</span> and innovative software solutions. I am passionate about turning real-world challenges into impactful tech projects.
+          I’m <span className="font-semibold text-purple-600">Jasleen Kaur Matharoo</span>, a 2026 Computer Science and Engineering graduate from Amity University Chhattisgarh. I have hands-on experience in <span className="font-medium text-purple-500">LLM post-training and evaluation</span> from my internship at Ethara AI, where I analyzed model responses to support better reasoning, alignment, and factual accuracy.
         </p>
 
         <p className="text-lg leading-relaxed mt-4 text-gray-800 dark:text-white">
-          I've developed smart systems including <span className="font-medium">AURA – an AI-driven women’s safety ecosystem</span>, and have won notable hackathons like the 
-          <span className="font-semibold"> Internal SIH 2024</span> and 
-          <span className="font-semibold"> Kalinga Hackathon 2025</span>. I enjoy building things that matter—whether it’s smart agriculture, predictive healthcare, or crime prevention.
+          I enjoy turning AI ideas into useful software, from a real-time voice RAG assistant and a document intelligence platform to a fine-tuned offline chatbot. My toolkit includes <span className="font-medium">Python, PyTorch, Hugging Face, NLP, RAG, and full-stack development</span>, and I also build Android applications.
         </p>
 
         <p className="text-lg leading-relaxed mt-4 text-gray-800 dark:text-white">
-          Outside of coding, I actively pursue learning through certifications in 
-          <span className="italic"> machine learning, ethical hacking</span>, and<span className="italic"> Android development</span>. My toolkit includes <strong>Python, Kotlin, SQL, Android Studio</strong> and more.
+          My work has been recognized with a <span className="font-semibold">Top 100 Teams</span> finish at Adobe India Hackathon 2025, third prize at Kalinga University Hackathon 2025, and a win at my university’s SIH 2024 internal hackathon.
         </p>
-<br></br>
- {/* ✅ Resume Download Button */}
-        <div className="text-center">
+
+        <div className="text-center mt-8">
           <a
             href="/Jasleen Kaur Matharoo Resume New.pdf"
             download="Jasleen Kaur Matharoo Resume.pdf"
